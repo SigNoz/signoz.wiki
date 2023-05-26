@@ -11,7 +11,7 @@ Here are some key takeaways from our cost analysis:
 
 Below is the snapshot of our full stack observability cost comparison. You can have a look at our complete <a href = "https://docs.google.com/spreadsheets/d/1EEw48D7SmC-DHKanT5hoiShT-AZcIfZDc9HQiVYdZBY/edit#gid=0" rel="noopener noreferrer nofollow" target="_blank" ><b>cost comparison analysis</b></a>.
 
-![sheet-link](https://github.com/SigNoz/signoz/assets/504541/efb3dea3-cb7a-4fa3-a6da-319c819964e7)
+[![sheet-link](https://github.com/SigNoz/signoz/assets/504541/efb3dea3-cb7a-4fa3-a6da-319c819964e7)](https://docs.google.com/spreadsheets/d/1EEw48D7SmC-DHKanT5hoiShT-AZcIfZDc9HQiVYdZBY/edit#gid=0)
 
 
 ### Cost comparison

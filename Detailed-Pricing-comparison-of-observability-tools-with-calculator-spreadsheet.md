@@ -105,19 +105,16 @@ Custom metrics give deeper insights into the performance of your application. It
 
 But vendors like Datadog charge $0.05 per custom metric, which limits a team’s ability to send and analyze custom metrics for monitoring.
 
-<figure data-zoomable align='center'>
-    <img src="/img/blog/2023/05/custom_metrics_pricing.webp" alt="Datadog custom metrics billing"/>
-    <figcaption><i>Datadog charges $0.05 per custom metric</i></figcaption>
-</figure>
+![custom_metrics_pricing copy](https://github.com/SigNoz/signoz/assets/504541/38126b0e-f8e7-4dd0-b108-af9793388b4d)
+
 
 <br></br>
 
 At scale, it can constitute up to 52% of your total billing.
 
-<figure data-zoomable align='center'>
-    <img src="/img/blog/2023/05/datadog_billing_custom_metrics.webp" alt="Custom metrics billing in Datadog"/>
-    <figcaption><i>Custom metrics billing can constitute a significant portion of your total bill with Datadog</i></figcaption>
-</figure>
+
+![datadog_billing_custom_metrics_copy](https://github.com/SigNoz/signoz/assets/504541/41665916-bfcb-46d7-929b-82b901703dda)
+
 
 <br></br>
 
@@ -128,6 +125,8 @@ SigNoz does not treat custom metrics any differently. The charges remain $0.1 pe
 User-based pricing is outdated. An observability tool is used for debugging performance issues, and you never know which engineer might need it. At SigNoz, we don’t charge based on user seats. 
 
 New Relic’s <a href = "https://newrelic.com/pricing" rel="noopener noreferrer nofollow" target="_blank" ><b>user pricing</b></a> can go up to $549/user. At scale, the cost of adding users can go up to 66% of the total bill.
+
+![new_relic_user_seat_pricing copy](https://github.com/SigNoz/signoz/assets/504541/48e9b09f-c811-4a77-89ce-a698ba532908)
 
 
 <br></br>
@@ -147,7 +146,6 @@ We are working tirelessly to improve our offering and value to our users. After 
 | New Relic | High user-based pricing limits collaboration. As teams become more diverse and cross-functional, you need to collaborate seamlessly. |
 | Grafana | It does not have a seamless three signals (logs, metrics, traces) in a single pane experience.  |
 
-At SigNoz, we strive to provide the most value for your money. We are also open source, and transparency is one of our core beliefs. Using SigNoz can enable your engineering teams to do much more with their data while providing more value for the same cost as compared to other observability tools.
 
 
 #### References

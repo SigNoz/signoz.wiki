@@ -1,28 +1,16 @@
-Democratize observability for engineering teams of all sizes!
-
-That’s the vision that drives us every day. SigNoz is open source, provides three signals (logs, metrics, and traces) under a single pane, and is OpenTelemetry-native. And it also costs lesser than other popular observability tools.
-
-<!--truncate-->
-
-![Cover Image](/img/blog/2023/05/signoz_pricing_comparison_cover.webp)
 
 We did a cost analysis of SigNoz and compared it with other vendors like DataDog, New Relic, and Grafana. SigNoz can provide up to 7x more value for money than vendors like Datadog and let your engineering team do so much more.
 
 Here are some key takeaways from our cost analysis:
 
-- SigNoz can provide up to **7x more value for money** than vendors like Datadog. The cost savings can enable engineering teams to send more data while spending lesser.
 
-- User-based SaaS pricing limits the ability of engineering teams to collaborate seamlessly. SigNoz does not charge for user seats. Vendors like **New Relic can charge up to 66%** of its total bill amount just **for adding users**.
+- User-based SaaS pricing limits the ability of engineering teams to collaborate seamlessly. 
 
 - Custom metrics are important for having a deeper understanding of your application. If you use Datadog, your custom metrics bill can be **up to 52% of your total billing**. SigNoz does not charge separately for custom metrics, and with $0.1 per million samples, it is the most cost-efficient tool for metrics monitoring.
 
 Below is the snapshot of our full stack observability cost comparison. You can have a look at our complete <a href = "https://docs.google.com/spreadsheets/d/1EEw48D7SmC-DHKanT5hoiShT-AZcIfZDc9HQiVYdZBY/edit#gid=0" rel="noopener noreferrer nofollow" target="_blank" ><b>cost comparison analysis</b></a>.
 
 
-<figure data-zoomable align='center'>
-    <img src="/img/blog/2023/05/full_stack_observability_cost_comparison.webp" alt="full-stack observability cost comparison"/>
-    <figcaption><i>SigNoz provides the best in class value for money as compared to other observability tools</i></figcaption>
-</figure>
 
 <br></br>
 
@@ -36,10 +24,7 @@ Recently, it was revealed that they charged a cryptocurrency company a bill of $
 
 A lot of users also pointed out how the sales team of Datadog relentlessly pursue engineers for signing up for their services.
 
-<figure data-zoomable align='center'>
-    <img src="/img/blog/2023/05/dd_65_mill_bill.webp" alt="Datadog's $65 mil bill"/>
-    <figcaption><i>Hackernews thread discussing issues with Datadog pricing</i></figcaption>
-</figure>
+
 
 <br></br>
 
@@ -142,10 +127,6 @@ User-based pricing is outdated. An observability tool is used for debugging perf
 
 New Relic’s <a href = "https://newrelic.com/pricing" rel="noopener noreferrer nofollow" target="_blank" ><b>user pricing</b></a> can go up to $549/user. At scale, the cost of adding users can go up to 66% of the total bill.
 
-<figure data-zoomable align='center'>
-    <img src="/img/blog/2023/05/new_relic_user_seat_pricing.webp" alt="User seats billing in New Relic"/>
-    <figcaption><i>User seat billing can constitute a significant portion of your total bill with New Relic.</i></figcaption>
-</figure>
 
 <br></br>
 
@@ -166,7 +147,6 @@ We are working tirelessly to improve our offering and value to our users. After 
 
 At SigNoz, we strive to provide the most value for your money. We are also open source, and transparency is one of our core beliefs. Using SigNoz can enable your engineering teams to do much more with their data while providing more value for the same cost as compared to other observability tools.
 
-<SignUps />
 
 #### References
 

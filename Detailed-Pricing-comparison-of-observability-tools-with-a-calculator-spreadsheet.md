@@ -151,3 +151,4 @@ We are working tirelessly to improve our offering and value to our users. After 
 #### References
 
 1. [Pricing Comparison Sheet](https://docs.google.com/spreadsheets/d/1EEw48D7SmC-DHKanT5hoiShT-AZcIfZDc9HQiVYdZBY/)
+2. [Original Blog](https://signoz.io/blog/pricing-comparison-signoz-vs-datadog-vs-newrelic-vs-grafana/)

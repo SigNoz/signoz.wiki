@@ -10,11 +10,12 @@ Here are some key takeaways from our cost analysis:
 
 Below is the snapshot of our full stack observability cost comparison. You can have a look at our complete <a href = "https://docs.google.com/spreadsheets/d/1EEw48D7SmC-DHKanT5hoiShT-AZcIfZDc9HQiVYdZBY/edit#gid=0" rel="noopener noreferrer nofollow" target="_blank" ><b>cost comparison analysis</b></a>.
 
+![full_stack_observability_cost_comparison copy](https://github.com/SigNoz/signoz/assets/504541/ba719463-9cd4-4095-83f9-ab6316d7c05f)
+
 
 
 <br></br>
 
-You can check out paid plans of SigNoz [here](https://signoz.io/pricing/?utm_source=pricing_blog&utm_medium=website).
 
 ## Issues with Datadog pricing
 

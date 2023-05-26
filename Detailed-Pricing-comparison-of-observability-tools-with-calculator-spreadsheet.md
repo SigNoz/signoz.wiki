@@ -25,6 +25,7 @@ Recently, it was revealed that they charged a cryptocurrency company a bill of $
 
 A lot of users also pointed out how the sales team of Datadog relentlessly pursue engineers for signing up for their services.
 
+![dd_65_mill_bill](https://github.com/SigNoz/signoz/assets/504541/a5835f4b-9e08-456c-9ce9-e384895bbce4)
 
 
 <br></br>

@@ -1,5 +1,6 @@
 
-We did a cost analysis of SigNoz and compared it with other vendors like DataDog, New Relic, and Grafana. SigNoz can provide up to 7x more value for money than vendors like Datadog and let your engineering team do so much more.
+We did a cost analysis of some of the popular observability products like DataDog, New Relic, and Grafana. 
+
 
 Here are some key takeaways from our cost analysis:
 
@@ -11,7 +12,6 @@ Here are some key takeaways from our cost analysis:
 Below is the snapshot of our full stack observability cost comparison. You can have a look at our complete <a href = "https://docs.google.com/spreadsheets/d/1EEw48D7SmC-DHKanT5hoiShT-AZcIfZDc9HQiVYdZBY/edit#gid=0" rel="noopener noreferrer nofollow" target="_blank" ><b>cost comparison analysis</b></a>.
 
 ![full_stack_observability_cost_comparison copy](https://github.com/SigNoz/signoz/assets/504541/ba719463-9cd4-4095-83f9-ab6316d7c05f)
-
 
 
 <br></br>

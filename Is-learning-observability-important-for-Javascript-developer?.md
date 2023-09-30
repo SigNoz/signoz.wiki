@@ -157,8 +157,7 @@ But this requirement is worth noting since it can complicate production deployme
 
 Once you run your dice roller app and send it a request, you should get large amount of data dumped to the console, ending with an object that looks like:
 
-```json
-{
+```{
   traceId: '770e3ec56b4e75bb5dda2083994e755f',
   parentId: undefined,
   traceState: undefined,
